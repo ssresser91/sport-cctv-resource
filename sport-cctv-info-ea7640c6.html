@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+    <title>日常对照 · NBA 直播观赛笔记</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fbfbfa;
+            color: #1e1e1e;
+            font-family: "Noto Serif SC", "Source Han Serif CN", "华文楷体", "Georgia", "Times New Roman", serif;
+            line-height: 1.8;
+            padding: 2rem 1.25rem;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page {
+            max-width: 720px;
+            width: 100%;
+        }
+
+        /* 头部 — 极简博客式 */
+        .blog-header {
+            margin-bottom: 3.5rem;
+            border-bottom: 1px solid #e5e2db;
+            padding-bottom: 1.8rem;
+        }
+
+        .blog-header h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            line-height: 1.2;
+            color: #1f1f1f;
+            margin-bottom: 0.5rem;
+        }
+
+        .blog-header .subhead {
+            font-size: 1rem;
+            color: #6b6760;
+            font-style: normal;
+            border-left: 3px solid #b7a99a;
+            padding-left: 1rem;
+            margin-top: 0.3rem;
+        }
+
+        /* 正文区域 */
+        .content {
+            font-size: 1.05rem;
+        }
+
+        .content p {
+            margin-bottom: 1.6rem;
+            text-align: left;
+            word-break: break-word;
+        }
+
+        .content a {
+            color: #3b6b4f;
+            text-decoration: none;
+            border-bottom: 1px dotted #bacebc;
+            transition: border-color 0.25s, color 0.25s;
+        }
+
+        .content a:hover,
+        .content a:focus {
+            color: #1f422f;
+            border-bottom: 1px solid #1f422f;
+        }
+
+        /* 引用 / 提示块 */
+        .callout {
+            background-color: #f4f1ec;
+            border-left: 4px solid #b3a493;
+            padding: 1.1rem 1.5rem;
+            margin: 2rem 0 2.4rem 0;
+            font-size: 0.98rem;
+            color: #35322d;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .callout strong {
+            font-weight: 600;
+            color: #2b3d31;
+        }
+
+        /* 小标题层级 */
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin: 2.6rem 0 0.9rem 0;
+            letter-spacing: -0.01em;
+            color: #1f1f1e;
+            border-bottom: 1px solid #eae7e0;
+            padding-bottom: 0.25rem;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin-top: 2.2rem;
+            margin-bottom: 0.6rem;
+            color: #2f3f34;
+        }
+
+        /* 点缀水平线 */
+        .divider {
+            margin: 2.6rem 0;
+            height: 1px;
+            background: linear-gradient(90deg, #dbd5cb, transparent);
+            border: none;
+        }
+
+        /* 访问句 / 结语 */
+        .visit-note {
+            margin-top: 3.2rem;
+            padding: 1.2rem 0 0.2rem 0;
+            border-top: 1px solid #dad5cc;
+            font-size: 0.95rem;
+            color: #4a4640;
+        }
+
+        .visit-note a {
+            font-weight: 500;
+        }
+
+        /* 响应式 */
+        @media (max-width: 580px) {
+            body {
+                padding: 1.5rem 1rem;
+            }
+
+            .blog-header h1 {
+                font-size: 1.8rem;
+            }
+
+            .blog-header .subhead {
+                font-size: 0.9rem;
+                padding-left: 0.75rem;
+            }
+
+            .content {
+                font-size: 1rem;
+            }
+
+            h2 {
+                font-size: 1.3rem;
+            }
+
+            h3 {
+                font-size: 1.08rem;
+            }
+
+            .callout {
+                padding: 0.9rem 1.1rem;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .blog-header h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- 博客式标题 -->
+    <header class="blog-header">
+        <h1>从观赛到查询：NBA 直播的日常对照</h1>
+        <div class="subhead">一篇笔记 · 关于赛程、延展与信息整理</div>
+    </header>
+
+    <!-- 正文 -->
+    <div class="content">
+
+        <p>对于很多习惯在深夜或清晨打开屏幕的人来说，NBA 直播不只是一种体育消费，它更像日常生活中的一个固定参照。比赛时间、球队状态、球员轮换——这些信息并非孤立存在，它们往往与上一周的战术调整、甚至季前交易产生关联。如果只是零散地观看，很容易丢失上下文。</p>
+
+        <p>于是查询成为一种自然的伴随动作。我们可能会在看完首节之后，翻看最近五场交锋记录；又或者因为某个新秀的表现，去回溯他的大学数据。这个过程中，一个稳定、更新及时的直播与信息聚合页面就变成了实用的起点。<a href="https://sport-cctv.com">NBA直播</a>在很多时候充当了这样一个角色：它不制造多余的噪音，而是把比赛本身放到最前面。对于只想快速确认“今天有哪些场次、几点开球”的人来说，这个页面避免了在多个标签页之间来回跳转的麻烦。</p>
+
+        <h2>对照与延伸：两个常见的使用场景</h2>
+
+        <p>第一种是赛前预习。比如周末有多场焦点战，通过一个简洁的列表了解开赛时间和转播平台，再配合短评或数据预览，就能在心里搭起当天的观赛框架。第二种发生在比赛进行中——当解说提到“这支球队过去七场客场防守效率排名联盟前三”时，你可能会立刻想去对照具体的数字曲线。这种即时的延伸阅读如果被卡在复杂的导航里，就会打断观赛节奏。</p>
+
+        <p>所以页面本身的结构也很重要。不需要花哨的视觉，但层级要清晰：哪一场是直播中，哪一场已经结束，哪一场即将开始。文字与时间线之间留出呼吸感，让目光能快速定位。这听起来简单，但许多体育站点反而在追求信息密度的过程中丢失了这种节奏。</p>
+
+        <div class="callout">
+            <strong>一点观察：</strong> 高质量的信息获取往往不是“更多”，而是“更近”。当页面把 NBA 直播放在一个可以直接审视的位置上，用户就能把注意力分配给比赛本身，而不是页面的操作逻辑。
+        </div>
+
+        <h3>多段正文：从赛程到球队叙事</h3>
+
+        <p>最近几个赛季，常规赛的密度让“背靠背”和“客场飞行距离”变成了影响比赛走向的隐性变量。如果你只是看一场比赛的结果，很难察觉其中体力分配的痕迹。但如果连续跟踪一支球队的直播，再结合赛后报告里的球员出场时间，就能慢慢读懂教练的轮换逻辑。这种阅读比赛的方式，很像读一本连载的章节小说——每一场都是前一章的延续。</p>
+
+        <p>从延伸阅读的角度看，很多球迷还会同时关注交易截止日后的阵容变化、新秀适应速度、以及伤病名单的更新。这些信息如果分散在不同的站点里，很容易让注意力碎片化。而一个以直播为锚点的页面，天然适合做这些信息的交叉点：你在这里看完比赛，然后自然链接到相关的数据页或分析文章。</p>
+
+        <p>当然，延伸的前提是克制。优秀的信息界面不会在直播画面上叠加太多浮动窗口，也不会用反复弹出的推送打断你的注意力。它安静地提供上下文，把选择权交还给用户。这恰恰是很多追求“点击率”的设计所忽视的。</p>
+
+        <hr class="divider">
+
+        <h2>FAQ 摘要：几个常见问题</h2>
+
+        <p><strong>Q：如何快速知道今天有哪些值得看的场次？</strong><br>
+        A：在直播页面通常会有按时间排列的当日赛程，焦点战会额外标注。建议优先看七点以后开球的场次，通常阵容更完整。</p>
+
+        <p><strong>Q：想回看某场直播的片段，有什么思路？</strong><br>
+        A：大多数平台不提供整场回放，但赛后集锦和战术剪辑是很好的补充。如果比赛中有关键时刻，可以在直播页面的相关链接里查找对应的视频片段。</p>
+
+        <p><strong>Q：页面信息更新频率怎么样？</strong><br>
+        A：赛程、比分和实时数据通常跟随官方数据源同步，延迟控制在几十秒以内。对于不需要秒级刷新的观赛场景来说，完全够用。</p>
+
+        <!-- 自然的访问句 — 嵌入链接 -->
+        <div class="visit-note">
+            如果你是那种喜欢把查询、对照和观赛揉在一起的人，那么把 <a href="https://sport-cctv.com">NBA直播</a> 当作日常赛程的起点页是顺理成章的事。不需要复杂的收藏夹，也不需要记住多个域名，一个页面就能承接从赛前预习到赛后复盘的大部分需求。
+        </div>
+
+        <p style="margin-top: 2rem; color: #6e6960; font-size: 0.92rem; border-top: 1px solid #ece8e1; padding-top: 1.2rem;">
+            · 本文仅作观赛方式分享，不构成任何赛事推荐或投注引导。数据及赛程请以官方发布为准。
+        </p>
+
+    </div><!-- .content -->
+
+</div><!-- .page -->
+</body>
+</html>
